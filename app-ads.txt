@@ -1,3 +1,5 @@
+OWNERDOMAIN=mojux.github.io
+
 # AdMob
 google.com, pub-1723200970518082, DIRECT, f08c47fec0942fa0
 
